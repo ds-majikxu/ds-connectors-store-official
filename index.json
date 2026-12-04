@@ -8,16 +8,26 @@
   },
   "plugins": [
     {
-      "id": "ds-fake-official",
-      "title": { "en": "DS Official fake connectors" },
-      "description": { "en": "Plays the CAD/CAM Connector and the PS NEO Connector, to develop DS Core without a device." },
+      "id": "ds-fake-cadcam",
+      "title": { "en": "CAD/CAM Connector (fake)" },
+      "description": { "en": "Plays the CAD/CAM Connector, to develop DS Core without a device." },
       "author": "Dentsply Sirona IoT Services Team",
-      "metadata": { "category": "development", "labels": ["fake"], "keywords": ["fake", "cadcam", "psneo"] },
+      "metadata": { "category": "development", "labels": ["fake"], "keywords": ["fake", "cadcam"] },
       "connectors": [
-        { "type": "fake-cadcam", "name": { "en": "CAD/CAM Connector (fake)" }, "description": { "en": "Plays the CAD/CAM Connector, which uploads scans." } },
+        { "type": "fake-cadcam", "name": { "en": "CAD/CAM Connector (fake)" }, "description": { "en": "Plays the CAD/CAM Connector, which uploads scans." } }
+      ],
+      "release": { "github": "ds-majikxu/ds-fake-connector-release", "tag-prefix": "ds-fake-cadcam-v" }
+    },
+    {
+      "id": "ds-fake-psneo",
+      "title": { "en": "PS NEO Connector (fake)" },
+      "description": { "en": "Plays the PS NEO Connector, to develop DS Core without a device." },
+      "author": "Dentsply Sirona IoT Services Team",
+      "metadata": { "category": "development", "labels": ["fake"], "keywords": ["fake", "psneo"] },
+      "connectors": [
         { "type": "fake-psneo", "name": { "en": "PS NEO Connector (fake)" }, "description": { "en": "Plays the PS NEO Connector, which connects a scanner with a battery." } }
       ],
-      "release": { "github": "ds-majikxu/ds-fake-connector-release", "tag-prefix": "ds-fake-official-v" }
+      "release": { "github": "ds-majikxu/ds-fake-connector-release", "tag-prefix": "ds-fake-psneo-v" }
     }
   ]
 }

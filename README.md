@@ -4,9 +4,12 @@ A store of plugins for **DS Connectors**: the file [`index.json`](index.json) li
 
 This is a proof of concept with fake connectors, to try the plugins without a device.
 
-| Plugin | Connectors | Releases |
+| Plugin | Connector | Releases |
 | - | - | - |
-| `ds-fake-official` | CAD/CAM Connector (fake), PS NEO Connector (fake) | [ds-fake-connector-release](https://github.com/ds-majikxu/ds-fake-connector-release) (tags `ds-fake-official-v<version>`) |
+| `ds-fake-cadcam` | CAD/CAM Connector (fake) | [ds-fake-connector-release](https://github.com/ds-majikxu/ds-fake-connector-release) (tags `ds-fake-cadcam-v<version>`) |
+| `ds-fake-psneo` | PS NEO Connector (fake) | [ds-fake-connector-release](https://github.com/ds-majikxu/ds-fake-connector-release) (tags `ds-fake-psneo-v<version>`) |
+
+Each plugin provides one connector.
 
 ## Add this store
 
@@ -22,4 +25,4 @@ A plugin is installed only if it is signed with a key that the service trusts (`
 TnC8b0S72De+kulmuV7v5SPwIXt3q291QWEjkmO1iwU=
 ```
 
-See also the [Partner store](https://github.com/ds-majikxu/ds-connectors-store-partner).
+See also the [Beta store](https://github.com/ds-majikxu/ds-connectors-store-beta).
